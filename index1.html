@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>For KZ</title>
+</head>
+<body class="container">
+    <div class="night"></div>
+    <div class="butterflies">
+      <svg class="butterfly" style="top:10%;left:15%;animation-delay:0s;" width="40" height="40" viewBox="0 0 40 40"><g><ellipse cx="20" cy="20" rx="6" ry="12" fill="#a18cd1"/><ellipse cx="20" cy="20" rx="6" ry="12" fill="#6ec6ff" transform="rotate(30 20 20)"/><ellipse cx="20" cy="20" rx="6" ry="12" fill="#4f8cff" transform="rotate(-30 20 20)"/><circle cx="20" cy="20" r="3" fill="#333"/></g></svg>
+      <svg class="butterfly" style="top:30%;left:70%;animation-delay:2s;" width="32" height="32" viewBox="0 0 40 40"><g><ellipse cx="20" cy="20" rx="5" ry="10" fill="#b2d8ff"/><ellipse cx="20" cy="20" rx="5" ry="10" fill="#4f8cff" transform="rotate(30 20 20)"/><ellipse cx="20" cy="20" rx="5" ry="10" fill="#6ec6ff" transform="rotate(-30 20 20)"/><circle cx="20" cy="20" r="2.5" fill="#333"/></g></svg>
+      <svg class="butterfly" style="top:60%;left:40%;animation-delay:1s;" width="36" height="36" viewBox="0 0 40 40"><g><ellipse cx="20" cy="20" rx="6" ry="11" fill="#a1bfff"/><ellipse cx="20" cy="20" rx="6" ry="11" fill="#4f8cff" transform="rotate(30 20 20)"/><ellipse cx="20" cy="20" rx="6" ry="11" fill="#b2e0ff" transform="rotate(-30 20 20)"/><circle cx="20" cy="20" r="2.8" fill="#333"/></g></svg>
+    </div>
+    <div class="fireflies"></div>
+    <div class="petals"></div>
+    <div class="cassette-container">
+      <div class="cassette">
+        <svg class="cassette-flower cassette-flower--left" viewBox="0 0 38 38"><g><ellipse cx="19" cy="10" rx="7" ry="10" fill="#a18cd1"/><ellipse cx="10" cy="19" rx="7" ry="10" fill="#b2d8ff"/><ellipse cx="28" cy="19" rx="7" ry="10" fill="#6ec6ff"/><ellipse cx="19" cy="28" rx="7" ry="10" fill="#e3f0ff"/><circle cx="19" cy="19" r="6" fill="#4f8cff"/></g></svg>
+        <svg class="cassette-flower cassette-flower--right" viewBox="0 0 38 38"><g><ellipse cx="19" cy="10" rx="7" ry="10" fill="#b2d8ff"/><ellipse cx="10" cy="19" rx="7" ry="10" fill="#a18cd1"/><ellipse cx="28" cy="19" rx="7" ry="10" fill="#e3f0ff"/><ellipse cx="19" cy="28" rx="7" ry="10" fill="#6ec6ff"/><circle cx="19" cy="19" r="6" fill="#4f8cff"/></g></svg>
+        <svg class="cassette-flower cassette-flower--bottom" viewBox="0 0 38 38"><g><ellipse cx="19" cy="10" rx="7" ry="10" fill="#6ec6ff"/><ellipse cx="10" cy="19" rx="7" ry="10" fill="#e3f0ff"/><ellipse cx="28" cy="19" rx="7" ry="10" fill="#a18cd1"/><ellipse cx="19" cy="28" rx="7" ry="10" fill="#b2d8ff"/><circle cx="19" cy="19" r="6" fill="#4f8cff"/></g></svg>
+        <div class="cassette-reel cassette-reel--left"></div>
+        <div class="cassette-reel cassette-reel--right"></div>
+        <div class="cassette-label">FOR LOVIE</div>
+      </div>
+      <div class="cassette-btns">
+        <button class="cassette-btn" id="cassettePlay" aria-label="Play Voice Message">▶️</button>
+        <button class="cassette-btn" id="cassettePause" aria-label="Pause Voice Message">⏸️</button>
+        <button class="cassette-btn" id="cassetteRestart" aria-label="Restart Voice Message">⏮️</button>
+      </div>
+      <!--
+        To use your own pre-recorded voice message:
+        1. Place your audio file (e.g., myvoice.mp3) in the same folder as this HTML file.
+        2. Change the src attribute below to your file name, e.g.:
+           <audio id="cassetteAudio" src="myvoice.mp3"></audio>
+        3. Reload the page.
+      -->
+      <audio id="cassetteAudio" src="VM.mp3"></audio>
+    </div>
+    <div class="text">
+        <div class="flowers">
+            <div class="flower flower--1">
+              <div class="flower__leafs flower__leafs--1">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__white-circle"></div>
+                <div class="flower__light flower__light--1"></div>
+                <div class="flower__light flower__light--2"></div>
+                <div class="flower__light flower__light--3"></div>
+                <div class="flower__light flower__light--4"></div>
+                <div class="flower__light flower__light--5"></div>
+                <div class="flower__light flower__light--6"></div>
+                <div class="flower__light flower__light--7"></div>
+                <div class="flower__light flower__light--8"></div>
+              </div>
+              <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+                <div class="flower__line__leaf flower__line__leaf--5"></div>
+                <div class="flower__line__leaf flower__line__leaf--6"></div>
+              </div>
+            </div>
+            <div class="flower flower--2">
+              <div class="flower__leafs flower__leafs--2">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__white-circle"></div>
+                <div class="flower__light flower__light--1"></div>
+                <div class="flower__light flower__light--2"></div>
+                <div class="flower__light flower__light--3"></div>
+                <div class="flower__light flower__light--4"></div>
+                <div class="flower__light flower__light--5"></div>
+                <div class="flower__light flower__light--6"></div>
+                <div class="flower__light flower__light--7"></div>
+                <div class="flower__light flower__light--8"></div>
+              </div>
+              <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+              </div>
+            </div>
+            <div class="flower flower--3">
+              <div class="flower__leafs flower__leafs--3">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__white-circle"></div>
+                <div class="flower__light flower__light--1"></div>
+                <div class="flower__light flower__light--2"></div>
+                <div class="flower__light flower__light--3"></div>
+                <div class="flower__light flower__light--4"></div>
+                <div class="flower__light flower__light--5"></div>
+                <div class="flower__light flower__light--6"></div>
+                <div class="flower__light flower__light--7"></div>
+                <div class="flower__light flower__light--8"></div>
+              </div>
+              <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+              </div>
+            </div>
+            <div class="flower flower--4">
+              <div class="flower__leafs flower__leafs--1">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__white-circle"></div>
+                <div class="flower__light flower__light--1"></div>
+                <div class="flower__light flower__light--2"></div>
+                <div class="flower__light flower__light--3"></div>
+                <div class="flower__light flower__light--4"></div>
+                <div class="flower__light flower__light--5"></div>
+                <div class="flower__light flower__light--6"></div>
+                <div class="flower__light flower__light--7"></div>
+                <div class="flower__light flower__light--8"></div>
+              </div>
+              <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+                <div class="flower__line__leaf flower__line__leaf--5"></div>
+                <div class="flower__line__leaf flower__line__leaf--6"></div>
+              </div>
+            </div>
+            <div class="flower flower--5">
+              <div class="flower__leafs flower__leafs--2">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__white-circle"></div>
+                <div class="flower__light flower__light--1"></div>
+                <div class="flower__light flower__light--2"></div>
+                <div class="flower__light flower__light--3"></div>
+                <div class="flower__light flower__light--4"></div>
+                <div class="flower__light flower__light--5"></div>
+                <div class="flower__light flower__light--6"></div>
+                <div class="flower__light flower__light--7"></div>
+                <div class="flower__light flower__light--8"></div>
+              </div>
+              <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+              </div>
+            </div>
+            <div class="flower flower--6">
+              <div class="flower__leafs flower__leafs--1">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__white-circle"></div>
+                <div class="flower__light flower__light--1"></div>
+                <div class="flower__light flower__light--2"></div>
+                <div class="flower__light flower__light--3"></div>
+                <div class="flower__light flower__light--4"></div>
+                <div class="flower__light flower__light--5"></div>
+                <div class="flower__light flower__light--6"></div>
+                <div class="flower__light flower__light--7"></div>
+                <div class="flower__light flower__light--8"></div>
+              </div>
+              <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+                <div class="flower__line__leaf flower__line__leaf--5"></div>
+                <div class="flower__line__leaf flower__line__leaf--6"></div>
+              </div>
+            </div>
+            <div class="flower flower--7">
+              <div class="flower__leafs flower__leafs--2">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__white-circle"></div>
+                <div class="flower__light flower__light--1"></div>
+                <div class="flower__light flower__light--2"></div>
+                <div class="flower__light flower__light--3"></div>
+                <div class="flower__light flower__light--4"></div>
+                <div class="flower__light flower__light--5"></div>
+                <div class="flower__light flower__light--6"></div>
+                <div class="flower__light flower__light--7"></div>
+                <div class="flower__light flower__light--8"></div>
+              </div>
+              <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+              </div>
+            </div>
+            <div class="flower flower--8">
+              <div class="flower__leafs flower__leafs--3">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__white-circle"></div>
+                <div class="flower__light flower__light--1"></div>
+                <div class="flower__light flower__light--2"></div>
+                <div class="flower__light flower__light--3"></div>
+                <div class="flower__light flower__light--4"></div>
+                <div class="flower__light flower__light--5"></div>
+                <div class="flower__light flower__light--6"></div>
+                <div class="flower__light flower__light--7"></div>
+                <div class="flower__light flower__light--8"></div>
+              </div>
+              <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+              </div>
+            </div>
+            <div class="flower flower--9">
+              <div class="flower__leafs flower__leafs--1">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__white-circle"></div>
+                <div class="flower__light flower__light--1"></div>
+                <div class="flower__light flower__light--2"></div>
+                <div class="flower__light flower__light--3"></div>
+                <div class="flower__light flower__light--4"></div>
+                <div class="flower__light flower__light--5"></div>
+                <div class="flower__light flower__light--6"></div>
+                <div class="flower__light flower__light--7"></div>
+                <div class="flower__light flower__light--8"></div>
+              </div>
+              <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+                <div class="flower__line__leaf flower__line__leaf--5"></div>
+                <div class="flower__line__leaf flower__line__leaf--6"></div>
+              </div>
+            </div>
+            <div class="flower flower--10">
+              <div class="flower__leafs flower__leafs--2">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__white-circle"></div>
+                <div class="flower__light flower__light--1"></div>
+                <div class="flower__light flower__light--2"></div>
+                <div class="flower__light flower__light--3"></div>
+                <div class="flower__light flower__light--4"></div>
+                <div class="flower__light flower__light--5"></div>
+                <div class="flower__light flower__light--6"></div>
+                <div class="flower__light flower__light--7"></div>
+                <div class="flower__light flower__light--8"></div>
+              </div>
+              <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+              </div>
+            </div>
+            <div class="flower flower--11"></div>
+            <div class="flower flower--12"></div>
+            <div class="flower flower--13"></div>
+            <div class="flower flower--14"></div>
+            <div class="flower flower--15"></div>
+            <div class="flower flower--16"></div>
+            <div class="flower flower--17"></div>
+            <div class="flower flower--18"></div>
+            <div class="flower flower--19"></div>
+            <div class="flower flower--20"></div>
+            <div class="garden-grass"></div>
+        </div>
+    </div>
+    <div style="width:100%;display:flex;justify-content:center;position:fixed;bottom:3vh;left:0;z-index:1000;">
+        <a href="index.html" class="switch-btn">Back to Birthday</a>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
